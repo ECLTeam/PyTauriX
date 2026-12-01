@@ -86,7 +86,7 @@ jobs:
       # checkout 必须在下载产物之前：其默认 clean 会清空工作区，
       # 若放在 download-artifact 之后会把 dist/ 构建产物一并删除。
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: dist
           merge-multiple: true
